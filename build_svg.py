@@ -20,7 +20,7 @@ W = 56                       # characters per line on the right, ". " included
 
 HEADER = "simon@yang"
 ABOUT = [
-    ("OS", "macOS, iOS, Linux"),
+    ("OS", "macOS, iOS (iPhone), Linux"),
     ("Uptime", None),        # filled by today.py (id age_data)
     ("Host", "University of Toronto"),
     ("Kernel", "BSc Computer Science"),
@@ -29,12 +29,12 @@ ABOUT = [
     ("Languages.Code", "Python, TypeScript, Solidity, Swift"),
     "dot",
     ("Research", "LLM agent safety"),
-    ("Interests", "SWE, AI agents, agent evals, DeFi"),
+    ("Interests", "SWE, ML, AI agents, RAG, AI applications"),
 ]
 CONTACT = [
     ("Email", "simonyang6869@gmail.com"),
     ("LinkedIn", "simonyangprofile"),
-    ("Site", "shimeng-dnx.pages.dev"),
+    ("Site", "ysmsimon.github.io"),
 ]
 
 THEMES = {
